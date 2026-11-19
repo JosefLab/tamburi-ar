@@ -11,4 +11,4 @@ let ticket=0;async function apply(){const s=selected();if(!s)return null;const m
 ['countRow','baseRow','plateRow'].forEach(id=>document.getElementById(id)?.addEventListener('click',()=>setTimeout(apply,0)));
 const photoBtn=document.getElementById('photoModeBtn');if(photoBtn)photoBtn.addEventListener('click',async e=>{if(Number(document.querySelector('#countRow .choice.active')?.dataset.count||1)===0)return;e.preventDefault();e.stopImmediatePropagation();await apply();if(currentUrl)syncModelTargets(currentUrl);if(typeof window.v9Start==='function')window.v9Start()},true);
 new MutationObserver(()=>{if(currentUrl&&viewer.src!==currentUrl){viewer.src=currentUrl;syncModelTargets(currentUrl)}}).observe(viewer,{attributes:true,attributeFilter:['src']});
-const mark=()=>{const v=document.querySelector('header h1 span');if(v)v.textContent='v10.92';document.title='Tamburi Standort AR v10.92'};mark();setTimeout(mark,700);setTimeout(apply,80);
+const mark=()=>{const v=document.querySelector('header h1 span');if(v)v.textContent='v10.98';document.title='Tamburi Standort AR v10.98'};mark();setTimeout(mark,700);setTimeout(apply,80);
